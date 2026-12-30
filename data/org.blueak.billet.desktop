@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Billet
+Comment=Per-app gamepad profile editor for Niello Handheld
+Exec=billet
+Icon=billet
+Terminal=false
+Categories=Settings;Utility;
+Keywords=gamepad;controller;profiles;input;
